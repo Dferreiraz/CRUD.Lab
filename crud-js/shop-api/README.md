@@ -85,11 +85,11 @@ A API também utiliza o pacote **better-sqlite3** para realizar a comunicação 
 
 | Método   | Endpoint            | Descrição                |
 | -------- | ------------------- | ------------------------ |
-| `GET`    | `/api/products`     | Lista todos os produtos  |
-| `GET`    | `/api/products/:id` | Busca um produto pelo ID |
-| `POST`   | `/api/products`     | Cria um novo produto     |
-| `PUT`    | `/api/products/:id` | Atualiza um produto      |
-| `DELETE` | `/api/products/:id` | Exclui um produto        |
+| `GET`    | `/api/shop`     | Lista todos os produtos  |
+| `GET`    | `/api/shop/:id` | Busca um produto pelo ID |
+| `POST`   | `/api/shop`     | Cria um novo produto     |
+| `PUT`    | `/api/shop/:id` | Atualiza um produto      |
+| `DELETE` | `/api/shop/:id` | Exclui um produto        |
 
 ---
 
@@ -101,7 +101,7 @@ Os endpoints podem ser testados utilizando ferramentas como **Postman** ou **Ins
 
 ### Exemplo de resposta
 
-**GET `/api/products`**
+**GET `/api/shop`**
 
 ```json
 {
@@ -120,7 +120,7 @@ Os endpoints podem ser testados utilizando ferramentas como **Postman** ou **Ins
 
 ### Exemplo de criação
 
-**POST `/api/products`**
+**POST `/api/shop`**
 
 ```json
 {
@@ -210,7 +210,7 @@ git clone https://github.com/Dferreiraz/crud-lab.git
 ### 2 - Entrar na pasta
 
 ```bash
-cd crud-lab/ShopAPI
+cd crud-lab/crud-js
 ```
 
 ### 3 - Instalar as dependências
@@ -222,8 +222,10 @@ npm install
 ### 4 - Iniciar o servidor
 
 ```bash
-node src/server.js
+npm start
 ```
+
+> Este módulo é servido pelo gateway no prefixo `/api/shop`.
 
 A API estará disponível em:
 

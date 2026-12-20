@@ -5,7 +5,7 @@
 <!-- MODELO MENU DE NAVEGAÇÃO -->
 <p align="center">
 •  
- <a href="#-Descrição-do-entregável">Descrição do Entregável</a> •
+ <a href="#-descrição-do-entregável">Descrição do Entregável</a> •
  <a href="#-sobre-o-projeto">Sobre</a> •
  <a href="#-funcionalidades">Funcionalidades</a> •
  <a href="#-layout">Layout</a> • 
@@ -107,7 +107,7 @@ git clone <https://github.com/Dferreiraz/Crud-lab>
 ### 2 - Entrar na pasta
 
 ```bash
-cd TasksAPI
+cd crud-js
 ```
 
 ### 3 - Instalar as dependências
@@ -119,8 +119,10 @@ npm install
 ### 4 - Iniciar o servidor
 
 ```bash
-node src/server.js
+npm start
 ```
+
+> Este módulo é servido pelo gateway no prefixo `/api/tasks`.
 
 A API estará disponível em:
 
