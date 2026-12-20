@@ -1,6 +1,8 @@
+const path = require('path')
 const Database = require('better-sqlite3')
 
-const db = new Database('src/database/products.db')
+const dbPath = path.join(__dirname, 'products.db')
+const db = new Database(dbPath)
 
 db.exec(`
     CREATE TABLE IF NOT EXISTS products (

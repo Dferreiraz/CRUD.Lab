@@ -5,10 +5,9 @@
 <!-- MODELO MENU DE NAVEGAÇÃO -->
 <p align="center">
 •  
- <a href="#-Descrição-do-entregável">Descrição do Entregável</a> •
+ <a href="#-descrição-do-entregável">Descrição do Entregável</a> •
  <a href="#-sobre-o-projeto">Sobre</a> •
  <a href="#-funcionalidades">Funcionalidades</a> •
- <a href="#-layout">Layout</a> • 
  <a href="#-como-executar-o-projeto">Como executar</a> • 
  <a href="#-tecnologias">Tecnologias</a> • 
  <a href="#-autor">Autor</a> • 
@@ -131,7 +130,7 @@ Executam funções intermediárias antes que a requisição chegue ao controller
 ## 📁 Estrutura do projeto
 
 ```text
-BookAPI/
+crud-js/book-api/
 │
 ├── src/
 │   ├── controllers/
@@ -146,7 +145,7 @@ BookAPI/
 │   ├── data/
 │   │   └── books.js
 │   │
-│   └── server.js
+│   └── app.js
 │
 ├── package.json
 ├── package-lock.json
@@ -174,10 +173,10 @@ Antes de começar, certifique-se de ter instalado:
 git clone <https://github.com/Dferreiraz/CRUD-lab>
 ```
 
-### 2. Entre na pasta do projeto
+### 2. Entre na pasta do laboratório JavaScript
 
 ```bash
-cd BookAPI
+cd crud-js
 ```
 
 ### 3. Instale as dependências
@@ -186,11 +185,13 @@ cd BookAPI
 npm install
 ```
 
-### 4. Inicie o servidor
+### 4. Inicie o gateway
 
 ```bash
 npm start
 ```
+
+> Este módulo é servido pelo gateway no prefixo `/api/books`.
 
 O servidor estará disponível em:
 

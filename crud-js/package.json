@@ -1,0 +1,24 @@
+{
+  "name": "crud-js-gateway",
+  "version": "1.0.0",
+  "description": "API Gateway unificado do CRUD Lab: orquestra os módulos book, tasks, products e shop em um único servidor Express.",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "express",
+    "api-gateway",
+    "modular-monolith",
+    "sqlite"
+  ],
+  "author": "Davi Ferreira",
+  "license": "MIT",
+  "dependencies": {
+    "better-sqlite3": "^13.0.3",
+    "cors": "^2.8.5",
+    "express": "^5.2.1"
+  }
+}

@@ -1,3 +1,10 @@
 node_modules/
 .env
 *.log
+.DS_Store
+
+# SQLite (gerado pelo seed da shop-api)
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
